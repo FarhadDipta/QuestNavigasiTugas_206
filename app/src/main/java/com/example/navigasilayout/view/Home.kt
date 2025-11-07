@@ -44,4 +44,13 @@ fun HomePage(
                 )
             )
         }
-    )
+    ){
+            paddingValues ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(paddingValues)
+                .padding(horizontal = 32.dp, vertical = 48.dp), // Increased horizontal and vertical padding
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally
+        )
