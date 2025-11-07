@@ -93,4 +93,12 @@ fun TampilData(
                         }
                     }
                 }
+                Spacer(modifier = Modifier.height(height = 32.dp))
+
+                Button(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(50.dp),
+                    onClick = OnBackBtnClick
+                )
 }
