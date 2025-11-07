@@ -56,5 +56,12 @@ fun TampilData(
                     titleContentColor = Color.White
                 )
             )
-        })
+        }){ isiRuang ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(paddingValues = isiRuang)
+                .padding(24.dp), // Added general padding
+            verticalArrangement = Arrangement.SpaceBetween
+        )
 }
