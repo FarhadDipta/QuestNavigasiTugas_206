@@ -50,23 +50,32 @@ fun HomePage(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(paddingValues)
-                .padding(horizontal = 32.dp, vertical = 48.dp), // Increased horizontal and vertical padding
+                .padding(horizontal = 32.dp, vertical = 48.dp),
             verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally
         ){
             Icon(
-                imageVector = Icons.Default.Assignment, // Changed icon for a form/assignment look
+                imageVector = Icons.Default.Assignment,
                 contentDescription = "Form Icon",
-                modifier = Modifier.size(140.dp), // Increased icon size
+                modifier = Modifier.size(140.dp),
                 tint = MaterialTheme.colorScheme.primary
             )
 
-            Spacer(modifier = Modifier.height(40.dp)) // Increased spacing
+            Spacer(modifier = Modifier.height(40.dp))
 
             Text(
-                text = "Selamat Datang!", // Simplified text
+                text = "Selamat Datang!",
                 fontSize = 34.sp,
-                fontWeight = FontWeight.ExtraBold, // Made text bolder
+                fontWeight = FontWeight.ExtraBold,
                 color = MaterialTheme.colorScheme.primary,
                 textAlign = TextAlign.Center
+            )Spacer(modifier = Modifier.height(12.dp))
+
+            Text(
+                text = "Isi formulir pendaftaran Anda dengan lengkap dan benar.",
+                fontSize = 16.sp,
+                color = Color.DarkGray,
+                textAlign = TextAlign.Center
             )
+
+            Spacer(modifier = Modifier.height(64.dp))
