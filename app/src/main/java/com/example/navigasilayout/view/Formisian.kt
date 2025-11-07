@@ -187,6 +187,23 @@ fun FormDataDiri(
                 thickness = 2.dp,
                 color = MaterialTheme.colorScheme.outlineVariant
             )
+            Button(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(56.dp),
+                enabled = textNama.isNotEmpty() && textAlamat.isNotEmpty(),
+                onClick = {
+                    nama = textNama
+                    jenis = textJK
+                    alamat = textAlamat
+                    status = textSP
+                    onSubmitClick()
+                }
+            ) {
+                Text(text = stringResource(id = R.string.submit), fontSize = 18.sp)
+            }
+
+            Spacer(modifier = Modifier.height(24.dp))
         }
     }
 }
