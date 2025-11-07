@@ -96,6 +96,14 @@ fun FormDataDiri(
                 onValueChange = { textNama = it }
             )
             Spacer(modifier = Modifier.height(24.dp))
+
+            Text(
+                text = "JENIS KELAMIN",
+                fontWeight = FontWeight.Bold,
+                fontSize = 14.sp,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.align(Alignment.Start)
+            )
         }
     }
 }
