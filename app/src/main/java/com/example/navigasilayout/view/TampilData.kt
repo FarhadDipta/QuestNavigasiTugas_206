@@ -68,5 +68,11 @@ fun TampilData(
                 verticalArrangement = Arrangement.spacedBy(
                     space = 16.dp // Increased space between cards
                 )
-            )
+            ){
+                items.forEach { item ->
+                    ElevatedCard(
+                        modifier = Modifier.fillMaxWidth(),
+                        elevation = CardDefaults.cardElevation(defaultElevation = 4.dp),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+                    )
 }
