@@ -87,6 +87,15 @@ fun FormDataDiri(
                 color = MaterialTheme.colorScheme.primary,
                 modifier = Modifier.align(Alignment.Start)
             )
+            OutlinedTextField(
+                value = textNama,
+                singleLine = true,
+                shape = MaterialTheme.shapes.medium, // Using medium shape
+                modifier = Modifier.fillMaxWidth(),
+                label = { Text(text = "Masukkan Nama Lengkap") },
+                onValueChange = { textNama = it }
+            )
+            Spacer(modifier = Modifier.height(24.dp))
         }
     }
 }
