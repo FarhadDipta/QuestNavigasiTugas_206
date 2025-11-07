@@ -53,4 +53,20 @@ fun HomePage(
                 .padding(horizontal = 32.dp, vertical = 48.dp), // Increased horizontal and vertical padding
             verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally
-        )
+        ){
+            Icon(
+                imageVector = Icons.Default.Assignment, // Changed icon for a form/assignment look
+                contentDescription = "Form Icon",
+                modifier = Modifier.size(140.dp), // Increased icon size
+                tint = MaterialTheme.colorScheme.primary
+            )
+
+            Spacer(modifier = Modifier.height(40.dp)) // Increased spacing
+
+            Text(
+                text = "Selamat Datang!", // Simplified text
+                fontSize = 34.sp,
+                fontWeight = FontWeight.ExtraBold, // Made text bolder
+                color = MaterialTheme.colorScheme.primary,
+                textAlign = TextAlign.Center
+            )
