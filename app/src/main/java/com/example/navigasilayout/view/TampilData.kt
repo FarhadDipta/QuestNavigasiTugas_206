@@ -82,4 +82,15 @@ fun TampilData(
                                 fontWeight = FontWeight.SemiBold,
                                 color = MaterialTheme.colorScheme.secondary // Color to stand out
                             )
+                            Spacer(modifier = Modifier.height(4.dp))
+                            Text(
+                                text = item.second,
+                                fontWeight = FontWeight.ExtraBold,
+                                fontSize = 24.sp, // Increased font size for data
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                            HorizontalDivider(thickness = 1.dp, color = Color.LightGray)
+                        }
+                    }
+                }
 }
