@@ -100,5 +100,14 @@ fun TampilData(
                         .fillMaxWidth()
                         .height(50.dp),
                     onClick = OnBackBtnClick
+                ){
+                    Text(text = "Kembali ke Formulir", fontSize = 16.sp)
+                }
+                Spacer(modifier = Modifier.height(height = 10.dp))
+                OutlinedButton(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(50.dp),
+                    onClick = onBackToHomeClick
                 )
 }
