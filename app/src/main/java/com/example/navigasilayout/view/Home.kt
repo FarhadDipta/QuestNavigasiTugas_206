@@ -69,7 +69,9 @@ fun HomePage(
                 fontWeight = FontWeight.ExtraBold,
                 color = MaterialTheme.colorScheme.primary,
                 textAlign = TextAlign.Center
-            )Spacer(modifier = Modifier.height(12.dp))
+            )
+
+            Spacer(modifier = Modifier.height(12.dp))
 
             Text(
                 text = "Isi formulir pendaftaran Anda dengan lengkap dan benar.",
@@ -79,3 +81,21 @@ fun HomePage(
             )
 
             Spacer(modifier = Modifier.height(64.dp))
+            Button(
+                onClick = onNavigateToForm,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(60.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = MaterialTheme.colorScheme.primary
+                )
+            ) {
+                Text(
+                    text = "Mulai Mengisi Formulir",
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.SemiBold
+                )
+            }
+        }
+    }
+}
