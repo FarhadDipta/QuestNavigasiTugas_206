@@ -57,4 +57,15 @@ fun FormDataDiri(
 
     val gender: List<String> = listOf("Laki-laki", "Perempuan")
     val statusKawin: List<String> = listOf("Janda", "Lajang", "Duda")
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(text = "Formulir Pendaftaran", color = Color.White) },
+                colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = MaterialTheme.colorScheme.primary,
+                    titleContentColor = Color.White
+                )
+            )
+        }
+    ){
 }
