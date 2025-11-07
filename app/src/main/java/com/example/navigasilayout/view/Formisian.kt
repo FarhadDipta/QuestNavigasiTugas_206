@@ -172,6 +172,21 @@ fun FormDataDiri(
                 color = MaterialTheme.colorScheme.primary,
                 modifier = Modifier.align(Alignment.Start)
             )
+            OutlinedTextField(
+                value = textAlamat,
+                singleLine = true,
+                shape = MaterialTheme.shapes.medium,
+                modifier = Modifier.fillMaxWidth(),
+                label = { Text(text = "Alamat Lengkap") },
+                onValueChange = { textAlamat = it }
+            )
+            Spacer(modifier = Modifier.height(32.dp))
+
+            HorizontalDivider(
+                modifier = Modifier.padding(vertical = 16.dp),
+                thickness = 2.dp,
+                color = MaterialTheme.colorScheme.outlineVariant
+            )
         }
     }
 }
