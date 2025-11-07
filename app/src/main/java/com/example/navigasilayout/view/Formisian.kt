@@ -130,6 +130,14 @@ fun FormDataDiri(
                 }
             }
             Spacer(modifier = Modifier.height(24.dp))
+
+            Text(
+                text = "STATUS PERKAWINAN",
+                fontWeight = FontWeight.Bold,
+                fontSize = 14.sp,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.align(Alignment.Start)
+            )
         }
     }
 }
