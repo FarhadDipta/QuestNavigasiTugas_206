@@ -109,5 +109,10 @@ fun TampilData(
                         .fillMaxWidth()
                         .height(50.dp),
                     onClick = onBackToHomeClick
-                )
+                ){
+                    Text(text = "Kembali ke Home", fontSize = 16.sp)
+                }
+            }
+        }
+    }
 }
