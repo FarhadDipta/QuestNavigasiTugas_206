@@ -74,5 +74,12 @@ fun TampilData(
                         modifier = Modifier.fillMaxWidth(),
                         elevation = CardDefaults.cardElevation(defaultElevation = 4.dp),
                         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
-                    )
+                    ){
+                        Column(modifier = Modifier.padding(16.dp)) { // Added internal padding
+                            Text(
+                                text = item.first.uppercase(),
+                                fontSize = 14.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = MaterialTheme.colorScheme.secondary // Color to stand out
+                            )
 }
