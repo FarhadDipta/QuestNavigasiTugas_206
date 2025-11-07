@@ -63,5 +63,10 @@ fun TampilData(
                 .padding(paddingValues = isiRuang)
                 .padding(24.dp), // Added general padding
             verticalArrangement = Arrangement.SpaceBetween
-        )
+        ){
+            Column(
+                verticalArrangement = Arrangement.spacedBy(
+                    space = 16.dp // Increased space between cards
+                )
+            )
 }
