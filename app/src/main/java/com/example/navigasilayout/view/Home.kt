@@ -33,4 +33,15 @@ import androidx.compose.ui.unit.sp
 fun HomePage(
     onNavigateToForm: () -> Unit,
     modifier: Modifier = Modifier
-)
+){
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(text = "Home Aplikasi", color = Color.White) },
+                colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = MaterialTheme.colorScheme.primary,
+                    titleContentColor = Color.White
+                )
+            )
+        }
+    )
