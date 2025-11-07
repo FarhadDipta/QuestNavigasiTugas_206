@@ -9,8 +9,8 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.navigasilayout.view.TampilData
-import com.example.navigasilayout.view.HomePage
-import com.example.navigasilayout.view.FormDataDiri
+import com.example.navigasilayout.view.Home
+import com.example.navigasilayout.view.Formisian
 
 
 enum class navigasi {
@@ -31,14 +31,14 @@ fun DataApp(
             modifier = modifier.padding(isiRuang)
         ) {
             composable(route = navigasi.Home.name) {
-                HomePage(
+                Home(
                     onNavigateToForm = {
                         navController.navigate(navigasi.Formulir.name)
                     }
                 )
             }
             composable(route = navigasi.Formulir.name) {
-                FormDataDiri(
+                Formisian(
                     onSubmitClick = {
                         navController.navigate(navigasi.Detail.name)
                     }

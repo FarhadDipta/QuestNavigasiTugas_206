@@ -41,7 +41,7 @@ import com.example.navigasilayout.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun FormDataDiri(
+fun Formisian(
     onSubmitClick: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {

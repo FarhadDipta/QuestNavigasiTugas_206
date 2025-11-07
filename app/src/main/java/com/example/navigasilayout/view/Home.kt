@@ -30,7 +30,7 @@ import androidx.compose.ui.unit.sp
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun HomePage(
+fun Home(
     onNavigateToForm: () -> Unit,
     modifier: Modifier = Modifier
 ){
