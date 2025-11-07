@@ -35,4 +35,9 @@ import com.example.navigasilayout.R
 fun TampilData(
     OnBackBtnClick: () -> Unit,
     onBackToHomeClick: () -> Unit = {}
-)
+){
+    val items = listOf(
+        Pair(first = stringResource(id = R.string.nama_lengkap), second = "Contoh Nama"),
+        Pair(first = stringResource(id = R.string.jenis_kelamin), second = "Lainnya"),
+        Pair(first = stringResource(id = R.string.alamat), second = "Yogyakarta")
+}
