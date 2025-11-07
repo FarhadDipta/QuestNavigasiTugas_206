@@ -204,6 +204,33 @@ fun FormDataDiri(
             }
 
             Spacer(modifier = Modifier.height(24.dp))
+
+            Text(
+                text = "PREVIEW DATA (Sebelum Submit)",
+                fontWeight = FontWeight.Bold,
+                fontSize = 14.sp,
+                color = Color.Black,
+                modifier = Modifier.align(Alignment.Start)
+            )
+            ElevatedCard(
+                elevation = CardDefaults.cardElevation(defaultElevation = 8.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(180.dp)
+                    .padding(bottom = 16.dp) // Added padding bottom for scroll
+            ){
+                Column(
+                    modifier = Modifier.padding(horizontal = 15.dp, vertical = 20.dp),
+                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    Text(text = "Nama   : ${if (nama.isEmpty()) "-" else nama}", color = MaterialTheme.colorScheme.onSecondaryContainer, fontWeight = FontWeight.SemiBold)
+                    Text(text = "Gender : ${if (jenis.isEmpty()) "-" else jenis}", color = MaterialTheme.colorScheme.onSecondaryContainer, fontWeight = FontWeight.SemiBold)
+                    Text(text = "Status : ${if (status.isEmpty()) "-" else status}", color = MaterialTheme.colorScheme.onSecondaryContainer, fontWeight = FontWeight.SemiBold)
+                    Text(text = "Alamat : ${if (alamat.isEmpty()) "-" else alamat}", color = MaterialTheme.colorScheme.onSecondaryContainer, fontWeight = FontWeight.SemiBold)
+                }
+            }
+            Spacer(modifier = Modifier.height(16.dp)) // Final padding for scroll
         }
     }
 }
